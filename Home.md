@@ -118,7 +118,7 @@ router.get('/result', function(req,res,next) {
 module.exports = router;
 ```
 
-### NodeJS MVC configuration file
+## NodeJS MVC configuration file
 
 All NodeJS MVC mechanism is configure in ```./KMPlusArchiveWebApp.js```
 
