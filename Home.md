@@ -1,7 +1,6 @@
+# nodejs-mvc project
 
-# nodejs-mvc
-
-this is a simple web apps allowing to expose the Node-js MVC capabilities.
+This is a simple web apps allowing to expose the Node-js MVC capabilities.
 
 This kind of web apps can easily replace huge .NET/Java infrastructure for small and autonomous web application.
 
@@ -10,7 +9,7 @@ This kind of web apps can easily replace huge .NET/Java infrastructure for small
     small footprint
     portable on all platform
     container compliant
-    modular (use only necessary componement)
+    modular (use only necessary component)
     fullstack javascript framework (very helpful in web apps univers)
 
 ### The Weakness:
@@ -20,29 +19,32 @@ This kind of web apps can easily replace huge .NET/Java infrastructure for small
 
 ## The nodejs component used in this apps:
 
-    Express.js : the MVC backbones
-    twig : the HTML rendering
-    sqlite3 : the Database storage manage (including database itself)
-    i18n : the Internationalisation framework
-    loadash : an handy feature to manage arrays.
+    **Express.js** : the MVC backbones
+    **twig **: the HTML rendering
+    **sqlite3 **: the Database storage manage (including database itself)
+    **i18n **: the Internationalisation framework
+    **loadash **: an handy feature to manage arrays.
 
-## The MVC directoires: 
+## The MVC directory structure: 
 
 ![TreeView project](https://github.com/david-dupont73/nodejs-mvc/blob/master/public/images/Project-treeview.png)
 
 ## Data Model management:
 
-I use Tim Robinson Data model specification to build the Data model Read this article http://timjrobinson.com/how-to-structure-your-nodejs-models-2/ for more information.
+I use _Tim Robinson Data model specification_ to build the Data model.
+ Read this article [http://timjrobinson.com/how-to-structure-your-nodejs-models-2/ ](http://timjrobinson.com/how-to-structure-your-nodejs-models-2/ ) for more information.
 
-In the mvc directory, data model file are stored in /Models folder.
+In the MVC directory, DataModel file are stored in `/Models` folder.
 
 File ```./test-sqlite.js``` contains code that create a SQLITE database.
 
 ## Multilanguage management
 
-localization file are stored into the /locales folder. It's a JSON File using a specific naming convention. for english: en.json for french: fr.json
+localization files are stored into the `/locales` folder. It's a JSON File using a specific naming convention. 
+for english: `en.json `
+for french: `fr.json`
 
-Read the following article for more information about i18n convention and usage: [https://www.npmjs.com/package/i18n](https://www.npmjs.com/package/i18n)
+Read the following article for more information about **i18n **convention & usage: [https://www.npmjs.com/package/i18n](https://www.npmjs.com/package/i18n)
 
 below, a sample for the french language.
 
@@ -67,7 +69,7 @@ In this project, I use ******sqlite3 ******plugIn to store my information. For a
 
 ## The view
 
-For the page rendering, i use TWIG engine (that look like Razor engine in .NET platform).
+For the page rendering, i use **TWIG engine** (that look like _Razor engine _in .NET platform).
 Like .NET, we have the ability to manage multi layout level (similar to the master page).
 below the source code of the ___MASTER ___Layout page.
 
@@ -99,7 +101,7 @@ below the source code of the ___MASTER ___Layout page.
 
 ## The Controller
 
-Controller file a all store in the ```./route``` folder.
+Controller files a all store in the ```./route``` folder.
 Below, a controller source code for the search page.
 
 ```
